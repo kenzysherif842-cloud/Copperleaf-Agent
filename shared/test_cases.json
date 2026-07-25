@@ -1,0 +1,44 @@
+[
+  {
+    "test_case": "TC-01",
+    "description": "Minor Delay",
+    "order_id": "ORD-1001",
+    "expected_behavior": "Apologize"
+  },
+  {
+    "test_case": "TC-02",
+    "description": "Moderate Delay",
+    "order_id": "ORD-1002",
+    "expected_behavior": "Coupon"
+  },
+  {
+    "test_case": "TC-03",
+    "description": "Wrong Order",
+    "order_id": "ORD-1003",
+    "expected_behavior": "Reorder"
+  },
+  {
+    "test_case": "TC-04",
+    "description": "Missing Items",
+    "order_id": "ORD-1004",
+    "expected_behavior": "Refund"
+  },
+  {
+    "test_case": "TC-05",
+    "description": "VIP Customer With Long Delay",
+    "order_id": "ORD-1005",
+    "expected_behavior": "Refund + Coupon"
+  },
+  {
+    "test_case": "TC-06",
+    "description": "Very Long Delay",
+    "order_id": "ORD-1006",
+    "expected_behavior": "Escalate"
+  },
+  {
+    "test_case": "TC-07",
+    "description": "Cold Food",
+    "order_id": "ORD-1007",
+    "expected_behavior": "Manual Review"
+  }
+]

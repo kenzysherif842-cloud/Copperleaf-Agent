@@ -1,0 +1,72 @@
+[
+    {
+        "order_id": "ORD-1001",
+        "customer_name": "Ahmed Ali",
+        "vip": false,
+        "order_value": 250,
+        "delay_minutes": 10,
+        "complaint_type": "None",
+        "missing_items": false,
+        "previous_complaints": 0
+    },
+    {
+        "order_id": "ORD-1002",
+        "customer_name": "Sara Mohamed",
+        "vip": false,
+        "order_value": 850,
+        "delay_minutes": 20,
+        "complaint_type": "Late Delivery",
+        "missing_items": false,
+        "previous_complaints": 1
+    },
+    {
+        "order_id": "ORD-1003",
+        "customer_name": "Omar Hassan",
+        "vip": false,
+        "order_value": 420,
+        "delay_minutes": 25,
+        "complaint_type": "Wrong Order",
+        "missing_items": false,
+        "previous_complaints": 0
+    },
+    {
+        "order_id": "ORD-1004",
+        "customer_name": "Mona Adel",
+        "vip": false,
+        "order_value": 300,
+        "delay_minutes": 18,
+        "complaint_type": "Missing Items",
+        "missing_items": true,
+        "previous_complaints": 2
+    },
+    {
+        "order_id": "ORD-1005",
+        "customer_name": "Youssef Tarek",
+        "vip": true,
+        "order_value": 950,
+        "delay_minutes": 70,
+        "complaint_type": "Late Delivery",
+        "missing_items": false,
+        "previous_complaints": 3
+    },
+    {
+        "order_id": "ORD-1006",
+        "customer_name": "Nour Ali",
+        "vip": false,
+        "order_value": 500,
+        "delay_minutes": 80,
+        "complaint_type": "Late Delivery",
+        "missing_items": false,
+        "previous_complaints": 1
+    },
+    {
+        "order_id": "ORD-1007",
+        "customer_name": "Layla Ibrahim",
+        "vip": false,
+        "order_value": 400,
+        "delay_minutes": 12,
+        "complaint_type": "Cold Food",
+        "missing_items": false,
+        "previous_complaints": 0
+    }
+]
